@@ -6,7 +6,6 @@ import {
   nodejs,
   docker,
   postgresql,
-  pegpark,
   francetravel,
   babble,
   yourok,
