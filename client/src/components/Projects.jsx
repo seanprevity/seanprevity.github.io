@@ -57,20 +57,20 @@ const ProjectCard = ({
             flex-col bg-linear-to-t from-black/85 via-black/60 to-transparent
             rounded-b-[24px] z-20"
           >
-            <div className="absolute top-0 right-0 m-3">
-              <div
-                onClick={() => window.open(repo, "_blank")}
-                className="bg-night sm:w-11 sm:h-11 w-10 h-10 rounded-full 
-                  flex justify-center items-center cursor-pointer
-                  sm:opacity-[0.9] opacity-[0.8]"
-              >
-                <img
-                  src={github}
-                  alt="source code"
-                  className="w-4/5 h-4/5 object-contain"
-                />
-              </div>
-            </div>
+            <a
+              href={repo}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="absolute top-0 right-0 m-3 bg-night sm:w-11 sm:h-11 w-10 h-10 rounded-full
+    flex justify-center items-center sm:opacity-[0.9] opacity-[0.8]"
+            >
+              <img
+                src={github}
+                alt="Source code on GitHub"
+                className="w-4/5 h-4/5 object-contain"
+              />
+            </a>
 
             <h2
               className="font-bold sm:text-[32px] text-[24px]
