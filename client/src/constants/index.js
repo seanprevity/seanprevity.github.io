@@ -20,6 +20,7 @@ import {
   mongodb,
   java,
   movierecs,
+  redisgo,
 } from "../assets";
 
 export const navLinks = [
@@ -245,26 +246,17 @@ const experiences = [
 const projects = [
   {
     id: "project-1",
-    name: "Pegasus Parking",
+    name: "Redis Clone",
     description:
-      "Finds the closest available UCF parking locations based on your destination and parking permit.",
+      "Redis-compatible in-memory database made with Go benchmarked against real Redis.",
     tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongodb",
-        color: "green-text-gradient",
-      },
-      {
-        name: "tailwind",
-        color: "pink-text-gradient",
-      },
+      { name: "go", color: "blue-text-gradient" },
+      { name: "tcp", color: "green-text-gradient" },
+      { name: "redis", color: "pink-text-gradient" },
     ],
-    image: pegpark,
-    repo: "https://github.com/seanprevity/pegasus-parking",
-    demo: "https://drive.google.com/file/d/1vXKBOCBq1IBONN2DMke0NKK5voBxYzjZ/view?usp=drive_link",
+    image: redisgo,
+    repo: "https://github.com/seanprevity/redis-go",
+    demo: "https://drive.google.com/file/d/1BhQhsaUtAGuj7rEsz8zIul3cH-d7_LWT/view?usp=sharing",
   },
   {
     id: "project-2",
@@ -357,7 +349,7 @@ const projects = [
     ],
     image: movierecs,
     repo: "https://github.com/seanprevity/movie-recs",
-    demo: "https://drive.google.com/file/d/1PFMo24ALguDorXwu98f1lh9ukSbSXUxq/view?usp=sharing",
+    demo: "https://drive.google.com/file/d/1DBB8KT4jWIqjCey5Z-i9y0Sg2jrD5MV6/view?usp=sharing",
   },
 ];
 

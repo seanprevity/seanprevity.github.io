@@ -41,6 +41,7 @@ import babble from "./projects/babble.png";
 import francetravel from "./projects/francetravel.png";
 import EPL from "./projects/EPL.png";
 import movierecs from "./projects/movie-recs.png";
+import redisgo from "./projects/redis-go.png";
 
 export {
   bwmap,
@@ -81,4 +82,5 @@ export {
   supabase,
   java,
   movierecs,
+  redisgo,
 };
