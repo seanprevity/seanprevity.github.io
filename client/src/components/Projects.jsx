@@ -17,6 +17,7 @@ const ProjectCard = ({
   active,
   handleClick,
 }) => {
+  const [hovered, setHovered] = useState(false);
   return (
     <motion.div
       variants={fadeIn("right", "spring", index * 0.5, 0.75)}
@@ -56,7 +57,7 @@ const ProjectCard = ({
             flex-col bg-linear-to-t from-black/85 via-black/60 to-transparent
             rounded-b-[24px] z-20"
           >
-            <div className="absolute inset-0 flex justify-end m-3">
+            <div className="absolute top-0 right-0 m-3">
               <div
                 onClick={() => window.open(repo, "_blank")}
                 className="bg-night sm:w-11 sm:h-11 w-10 h-10 rounded-full 
@@ -85,35 +86,27 @@ const ProjectCard = ({
             >
               {description}
             </p>
-            <button
-              className="live-demo flex justify-between 
-              sm:text-[16px] text-[14px] text-timberWolf 
-              font-bold font-beckman items-center py-5 pl-2 pr-3 
-              whitespace-nowrap gap-1 sm:w-[138px] sm:h-[50px] 
-              w-[125px] h-[46px] rounded-[10px] glassmorphism 
-              sm:mt-[22px] mt-[16px] hover:bg-battleGray 
-              hover:text-eerieBlack transition duration-200 
-              ease-in-out"
-              onClick={() => window.open(demo, "_blank")}
-              onMouseOver={() => {
-                document
-                  .querySelector(".btn-icon")
-                  .setAttribute("src", pineappleHover);
-              }}
-              onMouseOut={() => {
-                document
-                  .querySelector(".btn-icon")
-                  .setAttribute("src", pineapple);
-              }}
+            <a
+              href={demo}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              onMouseEnter={() => setHovered(true)}
+              onMouseLeave={() => setHovered(false)}
+              className="live-demo relative z-10 flex justify-center items-center gap-1
+    sm:text-[16px] text-[14px] text-timberWolf font-bold font-beckman
+    py-5 pl-2 pr-3 whitespace-nowrap sm:w-[138px] sm:h-[50px] w-[125px] h-[46px]
+    rounded-[10px] glassmorphism sm:mt-[22px] mt-[16px]
+    hover:bg-battleGray hover:text-timberWolf/75
+    transition duration-200 ease-in-out"
             >
               <img
-                src={pineapple}
-                alt="pineapple"
-                className="btn-icon sm:w-[34px] sm:h-[34px] 
-                  w-[30px] h-[30px] object-contain"
+                src={hovered ? pineappleHover : pineapple}
+                alt=""
+                className="sm:w-[34px] sm:h-[34px] w-[30px] h-[30px] object-contain"
               />
               LIVE DEMO
-            </button>
+            </a>
           </div>
         </>
       )}
