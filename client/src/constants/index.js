@@ -245,9 +245,9 @@ const experiences = [
 const projects = [
   {
     id: "project-1",
-    name: "Redis Clone",
+    name: "Go Key-Value Store",
     description:
-      "Redis-compatible in-memory database made with Go benchmarked against real Redis.",
+      "Redis-compatible in-memory database made with Go benchmarked against Redis.",
     tags: [
       { name: "go", color: "blue-text-gradient" },
       { name: "tcp", color: "green-text-gradient" },
