@@ -245,7 +245,7 @@ const experiences = [
 const projects = [
   {
     id: "project-1",
-    name: "Go Key-Value Store",
+    name: "Go KV Store",
     description:
       "Redis-compatible in-memory database made with Go benchmarked against Redis.",
     tags: [
