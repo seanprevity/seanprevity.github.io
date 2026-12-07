@@ -247,7 +247,7 @@ const projects = [
     id: "project-1",
     name: "Go KV Store",
     description:
-      "Redis-compatible in-memory database made with Go benchmarked against Redis.",
+      "Stores data in memory like Redis, with crash-safe persistence, transactions, and replication.",
     tags: [
       { name: "go", color: "blue-text-gradient" },
       { name: "tcp", color: "green-text-gradient" },
@@ -255,7 +255,7 @@ const projects = [
     ],
     image: redisgo,
     repo: "https://github.com/seanprevity/redis-go",
-    demo: "https://drive.google.com/file/d/1BhQhsaUtAGuj7rEsz8zIul3cH-d7_LWT/view?usp=sharing",
+    demo: "https://drive.google.com/file/d/1bEZIA4DFohNpjFmP2s7mkEaXNxrFxIoM/view?usp=sharing",
   },
   {
     id: "project-2",
